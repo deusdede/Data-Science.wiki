@@ -1,6 +1,6 @@
 ## Primeiro contato com Python
 
-### Python basics
+### Python basics (**Python 3**)
 
 IPython - interactive python
 
