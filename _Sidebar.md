@@ -6,3 +6,4 @@
 [2D Arithmetic](2D-Arithmetic)  
 [NumPy Basic Statistics](NumPy-Basic-Statistics)  
 [Histograms](Histograms)  
+[Labels](Labels)  
