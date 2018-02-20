@@ -43,4 +43,4 @@ excluir dados da poolhouse
 
 del(areas[-4:-2])
 
-<http://py3.codeskulptor.org/#user301_vxbnJPY3gh_1.py>
+[Exemplo](http://py3.codeskulptor.org/#user301_vxbnJPY3gh_1.py){:target="_blank"}
