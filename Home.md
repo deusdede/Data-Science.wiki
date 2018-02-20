@@ -23,5 +23,3 @@ int, float, str e bool
 type conversion
 
 str(), int(), float() e bool()
-
-[Próxima](List)
