@@ -24,4 +24,4 @@ type conversion
 
 str(), int(), float() e bool()
 
-[Próxima](URL_to_wiki)
+[Próxima](List)
