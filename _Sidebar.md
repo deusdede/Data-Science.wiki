@@ -1,3 +1,3 @@
 [Home](Home)<br>
-[List](List)
-[\function](Function)
+[List](List)<br>
+[Function](Function)
