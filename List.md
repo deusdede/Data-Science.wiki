@@ -30,8 +30,8 @@ house{-3:]
 
 house[-1][1]
 
-se fizermos uma lista exatamente igual a outra ao alterar um elemento de uma, como elas apontam para o mesmo endereço alteramos também a outra.
+> se fizermos uma lista exatamente igual a outra ao alterar um elemento de uma, como elas apontam para o mesmo endereço alteramos também a outra.
 
-se precisamos de listas independente ou usamos o slice ou usamos o método list.
+> se precisamos de listas independente ou usamos o slice ou usamos o método list.
 
 [Exemplo](Exemplo-Lista)
