@@ -5,4 +5,4 @@
 [2D NumPy Arrays](2D-NumPy-Arrays)  
 [2D Arithmetic](2D-Arithmetic)  
 [NumPy Basic Statistics](NumPy-Basic-Statistics)  
-[Histogram](Histogram)  
+[Histograms](Histograms)  
