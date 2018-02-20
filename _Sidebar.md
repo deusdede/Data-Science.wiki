@@ -3,4 +3,4 @@
 [Function](Function)  
 [Packages](Packages)  
 [2D NumPy Arrays](2D-NumPy-Arrays)  
-[2D Aritmetic](2D-Aritmetic)  
+[2D Arithmetic](2D-Arithmetic)  
