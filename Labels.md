@@ -34,4 +34,4 @@ tick_lab = ['1k','10k','100k']
 plt.xticks(tick_val, tick_lab)  
 
 \# After customizing, display the plot  
-plt.show(
+plt.show()
