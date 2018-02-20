@@ -43,4 +43,4 @@ excluir dados da poolhouse
 
 del(areas[-4:-2])
 
-<https://trinket.io/embed/python3/6db1926840>
+<http://py3.codeskulptor.org/#user301_vxbnJPY3gh_1.py>
