@@ -1,4 +1,3 @@
-
 install package (pip)
 
 pip3 install numpy
