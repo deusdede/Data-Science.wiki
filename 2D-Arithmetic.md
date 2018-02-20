@@ -19,5 +19,5 @@ conversion = np.array([0.0254, 0.453592, 1])
 \# Print out product of np_baseball and conversion  
 print(np_baseball*conversion)
 
-_no array np_baseball temos peso,altura e idade.  _
-_Ao multiplicarmos por conversion (pol to cm, libra to kg, 1), multiplicamos cada linhas do array pela linha do array conversion._
+> no array np_baseball temos peso,altura e idade.  
+> Ao multiplicarmos por conversion (pol to cm, libra to kg, 1), multiplicamos cada linhas do array pela linha do array conversion.
