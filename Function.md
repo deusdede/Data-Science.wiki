@@ -1,5 +1,3 @@
-Functions
-
 built in functions
 
 help(round) - help dos comandos no interactive python (IPython)
