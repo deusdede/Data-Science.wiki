@@ -34,3 +34,4 @@ se fizermos uma lista exatamente igual a outra ao alterar um elemento de uma, co
 
 se precisamos de listas independente ou usamos o slice ou usamos o método list.
 
+[Exemplo](Exemplo)
