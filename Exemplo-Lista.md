@@ -24,9 +24,7 @@ print(z)
 
 só altera o elemento na lista y
 
-areas = ["hallway", 11.25, "kitchen", 18.0, "chill zone", 20.0,
-
-        "bedroom", 10.75, "bathroom", 10.50]
+areas = ["hallway", 11.25, "kitchen", 18.0, "chill zone", 20.0, "bedroom", 10.75, "bathroom", 10.50]
 
 \# Add poolhouse data to areas, new list is areas_1
 
@@ -38,9 +36,7 @@ areas_2 = areas_1 + ["garage", 15.45]
 
 Delete list elements
 
-areas = ["hallway", 11.25, "kitchen", 18.0,
-       "chill zone", 20.0, "bedroom", 10.75,
-        "bathroom", 10.50, "poolhouse", 24.5,
+areas = ["hallway", 11.25, "kitchen", 18.0, "chill zone", 20.0, "bedroom", 10.75, "bathroom", 10.50, "poolhouse", 24.5,
         "garage", 15.45]
 
 excluir dados da poolhouse
