@@ -1,0 +1,95 @@
+\# np_baseball is available
+
+\# Import numpy  
+import numpy as np  
+
+\# Create np_height from np_baseball  
+np_height = np_baseball[0:,0]  
+
+\# Print out the mean of np_height  
+print(np.mean(np_height))  
+
+\# Print out the median of np_height  
+print(np.median(np_height))  
+
+\# np_baseball is available  
+
+\# Import numpy  
+import numpy as np  
+
+\# Print mean height (first column)  
+avg = np.mean(np_baseball[:,0])  
+print("Average: " + str(avg))  
+
+\# Print median height. Replace 'None'  
+med = np.median(np_baseball[:,0])  
+print("Median: " + str(med))  
+
+\# Print out the standard deviation on height. Replace 'None'  
+stddev = np.std(np_baseball[:,0])  
+print("Standard Deviation: " + str(stddev))  
+
+\# Print out correlation between first and second column. Replace 'None'  
+corr = np.corrcoef(np_baseball[:,0],np_baseball[:,1])  
+print("Correlation: " + str(corr))  
+
+\# heights and positions are available as lists  
+
+\# Import numpy  
+\import numpy as np  
+
+\# Convert positions and heights to numpy arrays: np_positions, np_heights  
+np_heights = np.array(heights)  
+np_positions = np.array(positions)  
+
+print(np_positions)  
+
+\# Heights of the goalkeepers: gk_heights  
+gk_heights=np_heights[np_positions == 'GK']  
+
+\# Heights of the other players: other_heights  
+other_heights=np_heights[np_positions != 'GK']  
+
+\# Print out the median height of goalkeepers. Replace 'None'  
+print("Median height of goalkeepers: " + str(np.median(gk_heights)))  
+
+\# Print out the median height of other players. Replace 'None'  
+print("Median height of other players: " + str(np.median(other_heights)))  
+
+Line Plot  
+
+\# Print the last item from year and pop  
+print(year[-1])  
+print(pop[-1])  
+
+\# Import matplotlib.pyplot as plt  
+import matplotlib.pyplot as plt  
+
+\# Make a line plot: year on the x-axis, pop on the y-axis  
+plt.plot(year,pop)  
+
+\# Display the plot with plt.show()  
+plt.show()  
+
+\# Print the last item of gdp_cap and life_exp  
+print(gdp_cap[-1])  
+print(life_exp[-1])  
+
+\# Make a line plot, gdp_cap on the x-axis, life_exp on the y-axis  
+plt.plot(gdp_cap, life_exp)  
+
+\# Display the plot  
+plt.show()  
+
+Scatter PLot  
+
+\# Change the line plot below to a scatter plot  
+plt.scatter(gdp_cap, life_exp)  
+
+\# Put the x-axis on a logarithmic scale  
+plt.xscale('log')  
+
+\# Show plot  
+plt.show()  
+
+aplicamos ao eixo x  uma escala logarítmica
