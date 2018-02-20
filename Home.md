@@ -108,3 +108,5 @@ areas = ["hallway", 11.25, "kitchen", 18.0,
 excluir dados da poolhouse
 
 del(areas[-4:-2])
+
+[Link Text](URL_to_wiki)
