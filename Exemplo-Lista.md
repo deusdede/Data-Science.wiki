@@ -42,5 +42,3 @@ areas = ["hallway", 11.25, "kitchen", 18.0, "chill zone", 20.0, "bedroom", 10.7
 excluir dados da poolhouse
 
 del(areas[-4:-2])
-
-<iframe src="https://trinket.io/embed/python3/6db1926840" width="100%" height="356" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen></iframe>
