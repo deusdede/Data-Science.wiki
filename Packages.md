@@ -10,13 +10,13 @@ import numpy as np
 
 np.array([1,2,3])
 
-General imports, like import math, make all functionality from the math package available to you. However, if you decide to only use a specific part of a package, you can always make your import more selective:
-from math import pi
-(evitar usar pois fica difícil identificar pelo código o pacote)
+_General imports, like import math, make all functionality from the math package available to you. However, if you decide to only use a specific part of a package, you can always make your import more selective:_
+_from math import pi_
+_(evitar usar pois fica difícil identificar pelo código o pacote)_
 
 from scipy.linalg import inv as my_inv
 
-NumPy - permite operações com list. operações com listas não são permitidas com python list.
+**NumPy - permite operações com list. operações com listas não são permitidas com python list.**
 
 listas com diferentes types tem behaviour diferentes
 
