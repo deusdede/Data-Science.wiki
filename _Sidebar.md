@@ -4,4 +4,4 @@
 [Packages](Packages)  
 [2D NumPy Arrays](2D-NumPy-Arrays)  
 [2D Arithmetic](2D-Arithmetic)  
-[A](NumPy:-Basic-Statistics)
+[A](NumPy-Basic-Statistics)
